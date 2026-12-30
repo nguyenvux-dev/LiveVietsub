@@ -1,0 +1,13 @@
+{
+ "manifest_version":3,
+ "minimum_chrome_version":"116",
+ "name":"Live Vietsub",
+ "description":"Phụ đề Anh – Việt cho tab đang xem. Nhận dạng và dịch ngay trên máy.",
+ "version":"1.5.1",
+ "optional_host_permissions":["https://cinesrc.st/*"],
+ "key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs7Rb4mzpUlVJ7otIQqp0rukgCgDAssCwj8JhiuOp8o+kUEtIIXKrtiZsN4PtFzUBm1N4wJ9YfWva4Q/4QYHGfS5S6hTzt8GG7Y+ZD/T64BxGaB2Ue1uTjLYGsHWjCcnJEWfdMl05/Zo+G89BGSssNtLvOoD20NhiVVyBkHG9JMNZOFNyJ+QmKgfigGMF02mc8xjfz+hlVti+cfttA3Hn3K5MQ6buhcRg6IPoiHLBZPhDm20xnjxcGrCjjCbL/akLxvAoG6AebyEpdRO5UvVyAv2BakK7AcPrqeQxv9ztUss54ITw9AADPJWbZcu66OYLOyJ/ZB0JF7WoAIbzVdUxZwIDAQAB",
+ "action":{"default_title":"Live Vietsub","default_popup":"popup.html"},
+ "permissions":["activeTab","scripting","tabCapture","offscreen","storage"],
+ "background":{"service_worker":"worker.js"},
+ "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; connect-src 'self' ws://127.0.0.1:17864"}
+}

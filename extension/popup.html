@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Live Vietsub</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 36 36" width="35" height="35" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"><rect x="1.5" y="1.5" width="33" height="33" rx="10" fill="#71efd0" stroke="none"/><path d="M9 15v6m6-12v18m6-15v12m6-9v5"/></svg>Live Vietsub</div><span id="status">Đang kiểm tra</span></header>
+<section class="preview">
+<div class="route">ANH <b>→</b> VIỆT</div>
+<div class="mountains"></div>
+<div id="sample">Mình về nhà thôi.<small id="sampleEn">Let's go home.</small></div>
+</section>
+<button id="auto" disabled>Tự dịch phim này</button>
+<button id="prepared" disabled>Bản dịch trước · Doomsday</button>
+<button id="sync" hidden>Căn tự động bằng âm thanh tab</button>
+<button id="toggle" disabled>Bắt đầu dịch tab này</button>
+<div id="note" role="status"></div>
+<div class="line"><label for="dual">Hiện thêm tiếng Anh</label><input id="dual" type="checkbox" role="switch"></div>
+<div class="line"><label for="hold" id="holdLabel">Giữ câu trước</label><select id="hold"><option value="0">Tắt</option><option value="2000">2 giây</option><option value="3500">3,5 giây</option><option value="5000">5 giây</option></select></div>
+<div class="line"><label for="size">Cỡ chữ</label><output id="sizeVal"></output></div>
+<input type="range" id="size" min="16" max="46" step="1">
+<div class="line"><label for="pos">Khoảng cách từ đáy</label><output id="posVal"></output></div>
+<input type="range" id="pos" min="3" max="65" step="1">
+<div class="line"><label for="shade">Độ đậm nền</label><output id="shadeVal"></output></div>
+<input type="range" id="shade" min="0" max="95" step="5">
+<div id="audioSync" hidden>
+<div class="line"><label for="delay">Hiện muộn thêm</label><output id="delayVal"></output></div>
+<input type="range" id="delay" min="0" max="3000" step="100"></div>
+<div id="trackSync">
+<div class="line"><label for="offset">Đồng bộ ±100 giây</label><output id="syncVal"></output></div>
+<input type="range" id="offset" min="-100000" max="100000" step="100">
+<div class="syncButtons"><button id="early">[ Sớm 0,1 s</button><button id="zero">\ Về 0</button><button id="late">Muộn 0,1 s ]</button></div></div>
+<footer><span>Âm thanh xử lý trên máy</span><button id="restore">Đặt lại</button></footer>
+<script src="popup.js"></script></body></html>

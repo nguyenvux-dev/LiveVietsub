@@ -1,0 +1,14 @@
+engine/data/
+__pycache__/
+*.pyc
+*.sqlite*
+*.log
+*.har
+*.env*
+extension/dialogue.json
+.ai-memory/
+*.srt
+*.vtt
+*.zip
+*.mp4
+*.wav
